@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>About | TTJUR - Official Website</title>
+  <meta name="description" content="Discover TTJUR, a group bringing together businesses across culture, creativity and innovation, agriculture and ecology, and retail through a shared outlook.">
+  <meta name="author" content="TTJUR">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#F8F8F4">
+
+  <link rel="canonical" href="https://ttjur.com/about.html">
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TTJUR">
+  <meta property="og:title" content="About | TTJUR - Official Website">
+  <meta property="og:description" content="Bringing different businesses together through a shared outlook.">
+  <meta property="og:url" content="https://ttjur.com/about.html">
+
+  <!-- TWITTER -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="About | TTJUR">
+  <meta name="twitter:description" content="Bringing different businesses together through a shared outlook.">
+
+  <!-- STRUCTURED DATA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About TTJUR",
+    "url": "https://ttjur.com/about.html",
+    "description": "Discover TTJUR and its businesses across culture, creativity, agriculture, ecology and retail.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "TTJUR",
+      "url": "https://ttjur.com/"
+    },
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "TTJUR",
+      "url": "https://ttjur.com/"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --background: #F8F8F4;
+      --navy: #263C59;
+      --blue: #668BC4;
+      --muted: #64839C;
+      --line: #E0E3DF;
+      --text: #536A7C;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--background);
+      color: var(--navy);
+      font-family: Arial, Helvetica, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1180px, 90%);
+      margin: auto;
+    }
+
+    /* HEADER */
+
+    header {
+      padding: 30px 0;
+    }
+
+    .navigation {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 29px;
+      font-weight: 700;
+      letter-spacing: -1.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+    }
+
+    .nav-links a {
+      font-size: 11px;
+      letter-spacing: 1px;
+      transition: opacity .25s;
+    }
+
+    .nav-links a:hover {
+      opacity: .55;
+    }
+
+    /* BREADCRUMB */
+
+    .breadcrumb {
+      padding-top: 35px;
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: .6px;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--navy);
+    }
+
+    /* INTRO */
+
+    .intro {
+      padding: 65px 0 65px;
+    }
+
+    .intro h1 {
+      max-width: 850px;
+      font-size: clamp(42px, 6vw, 70px);
+      line-height: 1.1;
+      letter-spacing: -2.5px;
+      font-weight: 500;
+      margin-bottom: 35px;
+    }
+
+    .intro p,
+    .approach p {
+      max-width: 650px;
+      font-size: 15px;
+      line-height: 1.95;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+
+    /* APPROACH */
+
+    .approach {
+      border-top: 1px solid var(--line);
+      padding: 55px 0;
+    }
+
+    .approach h2,
+    .future h2 {
+      max-width: 750px;
+      font-size: clamp(32px, 4vw, 48px);
+      line-height: 1.2;
+      font-weight: 500;
+      letter-spacing: -1.5px;
+      margin-bottom: 24px;
+    }
+
+    /* FUTURE */
+
+    .future {
+      padding: 45px 0 75px;
+      border-top: 1px solid var(--line);
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 25px 0 18px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 25px;
+    }
+
+    .get-in-touch {
+      font-size: 11px;
+      letter-spacing: 1px;
+      color: var(--blue);
+      transition: color .2s;
+    }
+
+    .get-in-touch:hover {
+      color: var(--navy);
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 20px;
+      font-size: 10px;
+      letter-spacing: 1px;
+      color: #89918C;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 5px;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 650px) {
+      header {
+        padding: 23px 0;
+      }
+
+      .logo {
+        font-size: 25px;
+      }
+
+      .nav-links {
+        gap: 16px;
+      }
+
+      .nav-links a {
+        font-size: 10px;
+      }
+
+      .breadcrumb {
+        padding-top: 25px;
+      }
+
+      .intro {
+        padding: 55px 0 45px;
+      }
+
+      .intro h1 {
+        letter-spacing: -1.5px;
+      }
+
+      .approach {
+        padding: 40px 0;
+      }
+
+      .future {
+        padding: 40px 0 55px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="container">
+
+    <nav class="navigation" aria-label="Main navigation">
+
+      <a href="/" class="logo" aria-label="TTJUR home">
+        TTJUR.
+      </a>
+
+      <div class="nav-links">
+        <a href="/about.html" aria-current="page">ABOUT</a>
+        <a href="/history.html">HISTORY</a>
+      </div>
+
+    </nav>
+
+  </header>
+
+  <main class="container">
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+      <a href="/">HOME</a>
+      &nbsp; / &nbsp;
+      ABOUT
+    </div>
+
+    <!-- INTRO -->
+    <section class="intro">
+
+      <h1>
+        Bringing different businesses together through a shared outlook.
+      </h1>
+
+      <p>
+        TTJUR brings together activities in culture,
+        creativity and innovation, agriculture and
+        ecology, and retail.
+      </p>
+
+      <p>
+        Each has its own identity, its own direction
+        and its own way of creating value. Together,
+        they reflect a shared interest in making
+        things better, finding new possibilities and
+        staying connected to what matters.
+      </p>
+
+    </section>
+
+    <!-- APPROACH -->
+    <section class="approach">
+
+      <h2>
+        Our way of seeing things.
+      </h2>
+
+      <p>
+        We believe in being grounded, clear and
+        transparent. In taking a natural approach,
+        staying curious and moving forward with
+        confidence.
+      </p>
+
+      <p>
+        We value substance, independent thinking
+        and the freedom to explore what comes next.
+      </p>
+
+    </section>
+
+    <!-- LOOKING AHEAD -->
+    <section class="future">
+
+      <h2>
+        Always open to what is possible.
+      </h2>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="container">
+
+    <div class="footer-top">
+
+      <a href="/" class="logo" aria-label="TTJUR home">
+        TTJUR.
+      </a>
+
+      <a
+        href="mailto:contact@ttjur.com"
+        class="get-in-touch">
+        GET IN TOUCH ↗
+      </a>
+
+    </div>
+
+    <div class="copyright">
+      © 2026 TTJUR. ALL RIGHTS RESERVED.
+    </div>
+
+  </footer>
+
+</body>
+</html>
