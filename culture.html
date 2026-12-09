@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Culture & Creativity | TTJUR - Official Website</title>
+  <meta name="description" content="Discover the creative world of TTJUR through Konpran and Zistwar. Thoughtful ideas, creative expression and new perspectives.">
+  <meta name="keywords" content="TTJUR, culture, creativity, innovation, Konpran, Zistwar, creative projects">
+  <meta name="author" content="TTJUR">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#F8F8F4">
+  <link rel="canonical" href="https://ttjur.com/culture.html">
+
+  <!-- SOCIAL SHARING -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TTJUR">
+  <meta property="og:title" content="Culture & Creativity | TTJUR">
+  <meta property="og:description" content="Exploring ideas, creativity and new perspectives through Konpran and Zistwar.">
+  <meta property="og:url" content="https://ttjur.com/culture.html">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Culture & Creativity | TTJUR">
+  <meta name="twitter:description" content="Discover the creative world of TTJUR.">
+
+  <!-- STRUCTURED DATA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Culture & Creativity | TTJUR",
+    "url": "https://ttjur.com/culture.html",
+    "description": "The culture and creativity sector of TTJUR, featuring Konpran and Zistwar.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "TTJUR",
+      "url": "https://ttjur.com/"
+    },
+    "about": {
+      "@type": "Organization",
+      "name": "TTJUR",
+      "url": "https://ttjur.com/"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --background: #F8F8F4;
+      --navy: #263C59;
+      --blue: #668BC4;
+      --muted: #64839C;
+      --soft-blue: #E4ECF2;
+      --line: #E0E3DF;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--background);
+      color: var(--navy);
+      font-family: Arial, Helvetica, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1180px, 90%);
+      margin: auto;
+    }
+
+    /* HEADER */
+
+    header {
+      padding: 30px 0;
+    }
+
+    .navigation {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 29px;
+      font-weight: 700;
+      letter-spacing: -1.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-links a {
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+
+    .nav-links a:hover {
+      opacity: .55;
+    }
+
+    /* BREADCRUMB */
+
+    .breadcrumb {
+      padding-top: 35px;
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: .6px;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--navy);
+    }
+
+    /* INTRO */
+
+    .intro {
+      padding: 95px 0 90px;
+    }
+
+    .intro-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: var(--muted);
+    }
+
+    .symbol {
+      font-size: 48px;
+      font-weight: 300;
+      color: var(--blue);
+    }
+
+    .intro h1 {
+      max-width: 850px;
+      font-size: clamp(40px, 6vw, 68px);
+      line-height: 1.08;
+      letter-spacing: -2.5px;
+      font-weight: 500;
+      margin-bottom: 25px;
+    }
+
+    .intro p {
+      max-width: 570px;
+      font-size: 16px;
+      line-height: 1.85;
+      color: #536A7C;
+    }
+
+    /* BUSINESSES */
+
+    .businesses {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      padding-bottom: 100px;
+    }
+
+    .business {
+      min-height: 330px;
+      border-radius: 13px;
+      padding: 35px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform .3s ease,
+                  box-shadow .3s ease;
+    }
+
+    .business:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(38,60,89,.08);
+    }
+
+    .konpran {
+      background: #E4ECF2;
+    }
+
+    .zistwar {
+      background: #E4E9E1;
+    }
+
+    .business-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .business-number {
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      opacity: .65;
+    }
+
+    .business-symbol {
+      font-size: 35px;
+      font-weight: 300;
+      opacity: .8;
+    }
+
+    .business h2 {
+      font-size: clamp(31px, 4vw, 43px);
+      font-weight: 500;
+      letter-spacing: -1.5px;
+      margin-bottom: 15px;
+    }
+
+    .business-description {
+      max-width: 390px;
+      font-size: 14px;
+      line-height: 1.85;
+      color: #536A7C;
+    }
+
+    .business-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 35px;
+    }
+
+    .business-link {
+      font-size: 11px;
+      letter-spacing: 1.1px;
+      color: var(--navy);
+      border-bottom: 1px solid rgba(38,60,89,.3);
+      padding-bottom: 5px;
+      transition: color .2s, border-color .2s;
+    }
+
+    .business-link:hover {
+      color: var(--blue);
+      border-color: var(--blue);
+    }
+
+    .external-arrow {
+      font-size: 20px;
+      color: var(--blue);
+    }
+
+    /* CLOSING */
+
+    .closing {
+      padding: 35px 0 70px;
+      border-top: 1px solid var(--line);
+    }
+
+    .closing h2 {
+      font-size: clamp(25px, 3vw, 36px);
+      font-weight: 500;
+      letter-spacing: -1px;
+      margin-bottom: 20px;
+    }
+
+    .closing p {
+      font-size: 14px;
+      line-height: 1.8;
+      color: #536A7C;
+      max-width: 550px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 25px 0 18px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 25px;
+    }
+
+    .get-in-touch {
+      font-size: 11px;
+      letter-spacing: 1px;
+      color: var(--blue);
+    }
+
+    .get-in-touch:hover {
+      color: var(--navy);
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 20px;
+      font-size: 10px;
+      letter-spacing: 1px;
+      color: #89918C;
+    }
+
+    /* ACCESSIBILITY */
+
+    a:focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 5px;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        padding: 23px 0;
+      }
+
+      .logo {
+        font-size: 25px;
+      }
+
+      .nav-links {
+        gap: 16px;
+      }
+
+      .nav-links a {
+        font-size: 10px;
+      }
+
+      .breadcrumb {
+        padding-top: 25px;
+      }
+
+      .intro {
+        padding: 65px 0 55px;
+      }
+
+      .intro h1 {
+        letter-spacing: -1.5px;
+      }
+
+      .businesses {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding-bottom: 65px;
+      }
+
+      .business {
+        min-height: 285px;
+        padding: 27px;
+      }
+
+      .closing {
+        padding: 30px 0 50px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="container">
+    <nav class="navigation" aria-label="Main navigation">
+
+      <a href="/" class="logo" aria-label="TTJUR home">
+        TTJUR.
+      </a>
+
+      <div class="nav-links">
+        <a href="/#about">ABOUT</a>
+        <a href="/#story">OUR STORY</a>
+      </div>
+
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+      <a href="/">HOME</a>
+      &nbsp; / &nbsp;
+      CULTURE &amp; CREATIVITY
+    </div>
+
+    <!-- INTRODUCTION -->
+    <section class="intro">
+
+      <div class="intro-top">
+        <span class="eyebrow">
+          TTJUR / CULTURE &amp; CREATIVITY
+        </span>
+
+        <span class="symbol" aria-hidden="true">∞</span>
+      </div>
+
+      <h1>
+        Ideas, expression and new perspectives.
+      </h1>
+
+      <p>
+        We believe creativity has the power to open new perspectives,
+        shape experiences and enrich everyday life.
+        Through different approaches and expressions, we bring
+        ideas into the world and give them room to grow.
+      </p>
+
+    </section>
+
+    <!-- CREATIVE BUSINESSES -->
+    <section class="businesses" aria-label="Our creative businesses">
+
+      <!-- KONPRAN -->
+      <a
+        href="https://konpran.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="business konpran"
+        aria-label="Visit Konpran website">
+
+        <div class="business-top">
+          <span class="business-number">
+            CREATIVE THINKING
+          </span>
+
+          <span class="business-symbol" aria-hidden="true">
+            ◌
+          </span>
+        </div>
+
+        <div>
+          <h2>KONPRAN.</h2>
+
+          <p class="business-description">
+            Looking closely. Asking better questions.
+            Making thoughtful decisions that consider
+            how things are used, experienced and become
+            part of everyday life.
+          </p>
+        </div>
+
+        <div class="business-bottom">
+          <span class="business-link">
+            VISIT KONPRAN ↗
+          </span>
+
+          <span class="external-arrow" aria-hidden="true">↗</span>
+        </div>
+
+      </a>
+
+      <!-- ZISTWAR -->
+      <a
+        href="https://zistwar.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="business zistwar"
+        aria-label="Visit Zistwar website">
+
+        <div class="business-top">
+          <span class="business-number">
+            STORIES &amp; EXPRESSION
+          </span>
+
+          <span class="business-symbol" aria-hidden="true">
+            ∿
+          </span>
+        </div>
+
+        <div>
+          <h2>ZISTWAR.</h2>
+
+          <p class="business-description">
+            Stories brought to life through different
+            forms of expression, connecting people,
+            ideas and experiences across formats.
+          </p>
+        </div>
+
+        <div class="business-bottom">
+          <span class="business-link">
+            VISIT ZISTWAR ↗
+          </span>
+
+          <span class="external-arrow" aria-hidden="true">↗</span>
+        </div>
+
+      </a>
+
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing">
+      <h2>Creativity is a way forward.</h2>
+
+      <p>
+        Different ideas. Different expressions.
+        Connected by a shared belief in possibilities
+        and a better everyday life.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="container">
+
+    <div class="footer-top">
+
+      <a href="/" class="logo" aria-label="TTJUR home">
+        TTJUR.
+      </a>
+
+      <a
+        href="mailto:contact@ttjur.com"
+        class="get-in-touch">
+        GET IN TOUCH ↗
+      </a>
+
+    </div>
+
+    <div class="copyright">
+      © 2026 TTJUR. ALL RIGHTS RESERVED.
+    </div>
+
+  </footer>
+
+</body>
+</html>
