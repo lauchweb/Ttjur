@@ -5,82 +5,60 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- PRIMARY SEO -->
-  <title>TTJUR - Official Website</title>
-
-  <meta name="description" content="Discover TTJUR, bringing together ecology and conservation, agriculture and farming, support and services, everyday places, and stories and people. Creating possibilities. Enriching life.">
-
-  <meta name="keywords" content="TTJUR, TTJUR official website, ecology, conservation, agriculture, farming, support, services, everyday places, stories, people">
-
+  <title>Ecology & Conservation | TTJUR</title>
+  <meta name="description" content="Explore ecology and conservation through Nou Andemik, dedicated to native flora, plant conservation, nursery cultivation and protecting the natural environment.">
+  <meta name="keywords" content="ecology, conservation, native plants, native flora, plant nursery, biodiversity, environmental conservation, Nou Andemik, Mauritius">
   <meta name="author" content="TTJUR">
-  <meta name="publisher" content="TTJUR">
-  <meta name="application-name" content="TTJUR">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#14243B">
   <meta name="color-scheme" content="dark">
-
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta name="googlebot" content="index, follow">
-  <meta name="bingbot" content="index, follow">
-
-  <!-- CANONICAL URL -->
-  <link rel="canonical" href="https://ttjur.com/">
-
-  <!-- LANGUAGE -->
-  <link rel="alternate" hreflang="en" href="https://ttjur.com/">
-  <link rel="alternate" hreflang="x-default" href="https://ttjur.com/">
+  <link rel="canonical" href="https://ttjur.com/ecology.html">
 
   <!-- OPEN GRAPH -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TTJUR">
-  <meta property="og:title" content="TTJUR - Official Website">
-  <meta property="og:description" content="Creating possibilities. Enriching life. Bringing together ecology, agriculture, services, everyday places, stories and people.">
-  <meta property="og:url" content="https://ttjur.com/">
-  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Ecology & Conservation | TTJUR">
+  <meta property="og:description" content="Explore ecology and conservation through Nou Andemik, dedicated to native flora, plant conservation and the natural environment.">
+  <meta property="og:url" content="https://ttjur.com/ecology.html">
 
   <!-- TWITTER -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="TTJUR - Official Website">
-  <meta name="twitter:description" content="Creating possibilities. Enriching life. Bringing together ecology, agriculture, services, everyday places, stories and people.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Ecology & Conservation | TTJUR">
+  <meta name="twitter:description" content="Explore ecology and conservation through Nou Andemik, native flora and environmental preservation.">
 
   <!-- STRUCTURED DATA -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://ttjur.com/#organization",
-        "name": "TTJUR",
-        "url": "https://ttjur.com/",
-        "email": "contact@ttjur.com",
-        "description": "TTJUR brings together activities in ecology and conservation, agriculture and farming, support and services, everyday places, and stories and people."
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://ttjur.com/#website",
-        "url": "https://ttjur.com/",
-        "name": "TTJUR - Official Website",
-        "publisher": {
-          "@id": "https://ttjur.com/#organization"
-        },
-        "inLanguage": "en"
-      }
-    ]
+    "@type": "WebPage",
+    "name": "Ecology & Conservation",
+    "url": "https://ttjur.com/ecology.html",
+    "description": "Explore ecology and conservation through Nou Andemik, dedicated to native flora, plant conservation and the natural environment.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "TTJUR",
+      "url": "https://ttjur.com/"
+    },
+    "about": {
+      "@type": "Thing",
+      "name": "Ecology and Conservation"
+    }
   }
   </script>
 
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-
   <style>
     :root {
-      --navy: #182A43;
+      --background: #14243B;
+      --navy: #263C59;
       --navy-dark: #142338;
       --blue: #668BC4;
-      --muted-blue: #C1CEDB;
-      --background: #14243B;
-      --card: #F3F1E9;
-      --card-text: #263C59;
-      --card-muted: #536A7C;
+      --muted: #C1CEDB;
+      --green: #56866D;
+      --off-white: #F3F1E9;
+      --soft-green: #E1E9DE;
+      --soft-green-2: #E9EBDD;
       --line: rgba(255,255,255,.12);
+      --white: #F8F8F4;
     }
 
     * {
@@ -95,7 +73,7 @@
 
     body {
       background: var(--background);
-      color: #F8F8F4;
+      color: var(--white);
       font-family: Arial, Helvetica, sans-serif;
       -webkit-font-smoothing: antialiased;
     }
@@ -118,26 +96,26 @@
 
     .navigation {
       display: flex;
-      align-items: center;
       justify-content: space-between;
+      align-items: center;
     }
 
     .logo {
       font-size: 29px;
       font-weight: 700;
       letter-spacing: -1.5px;
-      color: #F8F8F4;
+      color: var(--white);
     }
 
     .nav-links {
       display: flex;
-      gap: 34px;
+      gap: 32px;
     }
 
     .nav-links a {
       font-size: 11px;
-      letter-spacing: 1.1px;
-      color: #F8F8F4;
+      letter-spacing: 1px;
+      color: var(--white);
       transition: opacity .25s;
     }
 
@@ -145,13 +123,26 @@
       opacity: .6;
     }
 
-    /* HERO */
+    /* BREADCRUMB */
 
-    .hero {
+    .breadcrumb {
+      padding-top: 35px;
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: .6px;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--white);
+    }
+
+    /* INTRO */
+
+    .intro {
       padding: 95px 0 90px;
     }
 
-    .hero-top {
+    .intro-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -161,72 +152,15 @@
     .eyebrow {
       font-size: 11px;
       letter-spacing: 2px;
-      color: var(--muted-blue);
+      color: var(--muted);
     }
 
-    .infinity {
-      font-size: 56px;
-      line-height: 1;
-      color: #AFC3DE;
-      font-weight: 300;
-    }
+    /* EXACT HOMEPAGE ECOLOGY ICON */
 
-    .hero h1 {
-      max-width: 720px;
-      font-size: clamp(38px, 6vw, 66px);
-      line-height: 1.08;
-      font-weight: 500;
-      letter-spacing: -2.5px;
-      margin-bottom: 22px;
-      color: #F8F8F4;
-    }
-
-    .hero p {
-      font-size: 16px;
-      line-height: 1.8;
-      color: #D0DAE4;
-      max-width: 510px;
-    }
-
-    /* SECTORS */
-
-    .sectors {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      padding-bottom: 95px;
-    }
-
-    .sector {
-      min-height: 230px;
-      padding: 28px;
-      border-radius: 13px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background: var(--card);
-      color: var(--card-text);
-      transition: transform .3s ease,
-                  box-shadow .3s ease;
-    }
-
-    .sector:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 14px 30px rgba(0,0,0,.18);
-    }
-
-    .sector:focus-visible,
-    .nav-links a:focus-visible,
-    .get-in-touch:focus-visible {
-      outline: 2px solid var(--blue);
-      outline-offset: 5px;
-    }
-
-    /* INDIVIDUAL SECTOR ICONS */
-
-    .sector-icon {
+    .intro-icon {
       width: 42px;
       height: 42px;
+      color: #56866D;
       stroke: currentColor;
       fill: none;
       stroke-width: 1.5;
@@ -234,75 +168,142 @@
       stroke-linejoin: round;
     }
 
-    .culture .sector-icon {
-      color: #56866D;
-    }
-
-    .agriculture .sector-icon {
-      color: #64866B;
-    }
-
-    .services .sector-icon {
-      color: #668BC4;
-    }
-
-    .stories .sector-icon {
-      color: #9875A8;
-    }
-
-    .places .sector-icon {
-      color: #B47760;
-    }
-
-    .sector h2 {
-      font-size: clamp(19px, 2vw, 25px);
-      line-height: 1.25;
+    .intro h1 {
+      max-width: 850px;
+      font-size: clamp(40px, 6vw, 68px);
+      line-height: 1.08;
+      letter-spacing: -2.5px;
       font-weight: 500;
-      letter-spacing: -.6px;
+      color: var(--white);
+      margin-bottom: 25px;
+    }
+
+    .intro p {
+      max-width: 600px;
+      font-size: 16px;
+      line-height: 1.85;
+      color: #D0DAE4;
+    }
+
+    /* BUSINESSES */
+
+    .businesses {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      padding-bottom: 100px;
+    }
+
+    .business {
+      min-height: 330px;
+      border-radius: 13px;
+      padding: 35px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform .3s ease,
+                  box-shadow .3s ease;
+      color: #263C59;
+      background: #F3F1E9;
+    }
+
+    .business:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(0,0,0,.16);
+    }
+
+    .business-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .business-category {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1.7px;
+      color: #263C59;
+    }
+
+    /* EXACT HOMEPAGE ECOLOGY ICON */
+
+    .business-symbol {
+      width: 42px;
+      height: 42px;
+      color: #56866D;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .business-content {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       text-align: center;
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: calc(100% - 56px);
+      padding: 20px 0;
     }
 
-    .sector {
-      position: relative;
+    .business-description {
+      max-width: 390px;
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.8;
+      color: #263C59;
     }
 
-    /* SHARED VISION */
-
-    .vision {
-      padding: 38px;
-      margin-bottom: 55px;
+    .business-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 35px;
     }
 
-    .vision h2 {
+    .business-label {
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      color: #536A7C;
+    }
+
+    .business-link {
+      font-size: 11px;
+      letter-spacing: 1.1px;
+      color: #263C59;
+      border-bottom: 1px solid rgba(38,60,89,.3);
+      padding-bottom: 5px;
+      transition: color .2s, border-color .2s;
+    }
+
+    .business:hover .business-link {
+      color: #56866D;
+      border-color: #56866D;
+    }
+
+    /* CLOSING */
+
+    .closing {
+      padding: 35px 0 70px;
+    }
+
+    .closing h2 {
       font-size: clamp(25px, 3vw, 36px);
       font-weight: 500;
       letter-spacing: -1px;
-      margin-bottom: 24px;
-      color: #F8F8F4;
+      margin-bottom: 20px;
+      color: var(--white);
     }
 
-    .vision-bottom {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+    .closing p {
+      max-width: 550px;
+      font-size: 14px;
+      line-height: 1.8;
+      color: #D0DAE4;
     }
 
-    .vision-bottom span {
-      font-size: 10px;
-      letter-spacing: 1.6px;
-      color: var(--muted-blue);
-    }
-
-    .vision-bottom .infinity {
-      font-size: 40px;
-    }
-
-    /* FOOTER */
+    /* FOOTER - MATCHING INDEX.HTML */
 
     footer {
       padding: 25px 0 18px;
@@ -310,8 +311,8 @@
 
     .footer-top {
       display: flex;
-      align-items: center;
       justify-content: space-between;
+      align-items: center;
       padding-bottom: 25px;
     }
 
@@ -334,7 +335,12 @@
       letter-spacing: 1px;
     }
 
-    /* RESPONSIVE */
+    a:focus-visible {
+      outline: 2px solid #668BC4;
+      outline-offset: 5px;
+    }
+
+    /* MOBILE */
 
     @media (max-width: 650px) {
       header {
@@ -346,43 +352,38 @@
       }
 
       .nav-links {
-        gap: 17px;
+        gap: 16px;
       }
 
       .nav-links a {
         font-size: 10px;
       }
 
-      .hero {
+      .breadcrumb {
+        padding-top: 25px;
+      }
+
+      .intro {
         padding: 65px 0 55px;
       }
 
-      .hero h1 {
+      .intro h1 {
         letter-spacing: -1.5px;
       }
 
-      .sectors {
+      .businesses {
         grid-template-columns: 1fr;
-        gap: 12px;
+        gap: 14px;
         padding-bottom: 65px;
       }
 
-      .sector {
-        min-height: 145px;
-        padding: 23px;
+      .business {
+        min-height: 285px;
+        padding: 27px;
       }
 
-      .sector h2 {
-        max-width: 270px;
-      }
-
-      .vision {
-        padding: 30px 0;
-        margin-bottom: 30px;
-      }
-
-      .footer-top {
-        padding-bottom: 20px;
+      .closing {
+        padding: 30px 0 50px;
       }
     }
 
@@ -401,46 +402,40 @@
 <body>
 
   <!-- HEADER -->
-  <header class="container" id="about">
+  <header class="container">
     <nav class="navigation" aria-label="Main navigation">
-      <a href="/" class="logo" aria-label="TTJUR home">TTJUR.</a>
+
+      <a href="/" class="logo" aria-label="TTJUR home">
+        TTJUR.
+      </a>
 
       <div class="nav-links">
-        <a href="#about">ABOUT</a>
-        <a href="#story">OUR STORY</a>
+        <a href="/#about">ABOUT</a>
+        <a href="/#story">OUR STORY</a>
       </div>
+
     </nav>
   </header>
 
   <main class="container">
 
-    <!-- HERO -->
-    <section class="hero" aria-labelledby="main-heading">
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+      <a href="index.html">HOME</a>
+      &nbsp; / &nbsp;
+      ECOLOGY &amp; CONSERVATION
+    </div>
 
-      <div class="hero-top">
-        <span class="eyebrow">A GROUP LOOKING FORWARD</span>
-        <span class="infinity" aria-hidden="true">∞</span>
-      </div>
+    <!-- INTRO -->
+    <section class="intro">
 
-      <h1 id="main-heading">
-        Creating possibilities. Enriching life.
-      </h1>
+      <div class="intro-top">
+        <span class="eyebrow">
+          ECOLOGY / CONSERVATION
+        </span>
 
-      <p>
-        Bringing together creativity, nature and everyday discoveries.
-      </p>
-
-    </section>
-
-    <!-- SECTORS -->
-    <section class="sectors" aria-label="Our fields of activity">
-
-      <!-- ECOLOGY & CONSERVATION -->
-      <a href="/ecology.html"
-         class="sector culture"
-         aria-label="Explore Ecology and Conservation">
-
-        <svg class="sector-icon"
+        <!-- EXACT ORIGINAL HOMEPAGE ECOLOGY ICON -->
+        <svg class="intro-icon"
              viewBox="0 0 40 40"
              aria-hidden="true">
           <path d="M20 35V20"/>
@@ -450,94 +445,87 @@
           <path d="M29 12L20 20"/>
         </svg>
 
-        <h2>Ecology &amp; Conservation</h2>
-      </a>
+      </div>
 
-      <!-- AGRICULTURE & FARMING -->
-      <a href="/agriculture.html"
-         class="sector agriculture"
-         aria-label="Explore Agriculture and Farming">
+      <h1>
+        A closer connection with the world around us.
+      </h1>
 
-        <svg class="sector-icon"
-             viewBox="0 0 40 40"
-             aria-hidden="true">
-          <path d="M20 35V13"/>
-          <path d="M20 22C11 22 8 16 9 9C16 8 22 13 20 22Z"/>
-          <path d="M20 17C20 9 26 5 33 6C34 14 28 19 20 17Z"/>
-          <path d="M7 35H33"/>
-          <path d="M11 30L20 25L29 30"/>
-          <path d="M14 35V30"/>
-          <path d="M26 35V30"/>
-        </svg>
+      <p>
+        We believe in the value of the living world,
+        the importance of preserving what matters
+        and the responsibility we share in caring
+        for the places and environments around us.
+      </p>
 
-        <h2>Agriculture &amp; Farming</h2>
-      </a>
+    </section>
 
-      <!-- SUPPORT & SERVICES -->
-      <a href="/services.html"
-         class="sector services"
-         aria-label="Explore Support and Services">
+    <!-- BUSINESSES -->
+    <section class="businesses" aria-label="Ecology and conservation">
 
-        <svg class="sector-icon"
-             viewBox="0 0 40 40"
-             aria-hidden="true">
-          <path d="M24 8A9 9 0 0 0 12 19L5 26L14 35L21 28A9 9 0 0 0 32 16L25 23L17 15L24 8Z"/>
-          <path d="M9 30L12 33"/>
-        </svg>
+      <!-- NOU ANDEMIK -->
+      <a
+        href="https://nou.andemik.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="business andemik"
+        aria-label="Visit Nou Andemik website">
 
-        <h2>Support &amp; Services</h2>
-      </a>
+        <div class="business-top">
 
-      <!-- EVERYDAY PLACES -->
-      <a href="/everyday-places.html"
-         class="sector places"
-         aria-label="Explore Everyday Places">
+          <span class="business-category">
+            NOU ANDEMIK
+          </span>
 
-        <svg class="sector-icon"
-             viewBox="0 0 40 40"
-             aria-hidden="true">
-          <path d="M5 17L8 7H32L35 17"/>
-          <path d="M7 17V34H33V17"/>
-          <path d="M5 17C5 21 11 21 11 17C11 21 17 21 17 17C17 21 23 21 23 17C23 21 29 21 29 17C29 21 35 21 35 17"/>
-          <path d="M16 34V25H24V34"/>
-          <path d="M13 12H27"/>
-        </svg>
+          <!-- EXACT ORIGINAL HOMEPAGE ECOLOGY ICON -->
+          <svg class="business-symbol"
+               viewBox="0 0 40 40"
+               aria-hidden="true">
+            <path d="M20 35V20"/>
+            <path d="M20 25C9 25 5 17 7 7C17 6 24 12 20 25Z"/>
+            <path d="M20 20C20 9 27 4 36 5C37 15 30 23 20 20Z"/>
+            <path d="M12 16L20 25"/>
+            <path d="M29 12L20 20"/>
+          </svg>
 
-        <h2>Everyday Places</h2>
-      </a>
+        </div>
 
-      <!-- STORIES & PEOPLE -->
-      <a href="/stories-people.html"
-         class="sector stories"
-         aria-label="Explore Stories and People">
+        <div class="business-content">
 
-        <svg class="sector-icon"
-             viewBox="0 0 40 40"
-             aria-hidden="true">
-          <rect x="5" y="9" width="30" height="22" rx="3"/>
-          <path d="M16 15L26 20L16 25V15Z"/>
-          <path d="M10 5V9"/>
-          <path d="M20 5V9"/>
-          <path d="M30 5V9"/>
-          <path d="M10 31V35"/>
-          <path d="M20 31V35"/>
-          <path d="M30 31V35"/>
-        </svg>
+          <p class="business-description">
+            A nursery and fieldwork initiative dedicated
+            to helping native flora thrive.
+          </p>
 
-        <h2>Stories &amp; People</h2>
+        </div>
+
+        <div class="business-bottom">
+
+          <span class="business-label">
+            NATIVE FLORA
+          </span>
+
+          <span class="business-link">
+            VISIT NOU ANDEMIK
+          </span>
+
+        </div>
+
       </a>
 
     </section>
 
-    <!-- OUR STORY -->
-    <section class="vision" id="story">
+    <!-- CLOSING -->
+    <section class="closing">
 
-      <h2>A shared vision. A continuous journey.</h2>
+      <h2>
+        What matters is worth looking after.
+      </h2>
 
-      <div class="vision-bottom">
-        <span>CONNECTED BY SHARED VALUES</span>
-        <span class="infinity" aria-hidden="true">∞</span>
-      </div>
+      <p>
+        A commitment to preserving the
+        world around us and the things that matter.
+      </p>
 
     </section>
 
@@ -552,8 +540,8 @@
         TTJUR.
       </a>
 
-      <a class="get-in-touch"
-         href="mailto:contact@ttjur.com">
+      <a href="mailto:contact@ttjur.com"
+         class="get-in-touch">
         GET IN TOUCH ↗
       </a>
 
