@@ -10,7 +10,7 @@
   <meta name="keywords" content="TTJUR, agriculture, farming">
   <meta name="author" content="TTJUR">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#F8F8F4">
+  <meta name="theme-color" content="#263C59">
   <link rel="canonical" href="https://ttjur.com/agriculture.html">
 
   <!-- OPEN GRAPH -->
@@ -48,14 +48,15 @@
 
   <style>
     :root {
-      --background: #F8F8F4;
+      --background: #263C59;
       --navy: #263C59;
       --blue: #668BC4;
-      --muted: #64839C;
+      --muted: #B5C6D8;
       --green: #64866B;
-      --soft-green: #E1E9DE;
-      --soft-green-2: #E9EBDD;
-      --line: #E0E3DF;
+      --card: #F8F8F4;
+      --soft-green: #F8F8F4;
+      --soft-green-2: #F8F8F4;
+      --line: rgba(248,248,244,.22);
     }
 
     * {
@@ -70,7 +71,7 @@
 
     body {
       background: var(--background);
-      color: var(--navy);
+      color: var(--card);
       font-family: Arial, Helvetica, sans-serif;
       -webkit-font-smoothing: antialiased;
     }
@@ -101,6 +102,7 @@
       font-size: 29px;
       font-weight: 700;
       letter-spacing: -1.5px;
+      color: var(--card);
     }
 
     .nav-links {
@@ -111,6 +113,7 @@
     .nav-links a {
       font-size: 11px;
       letter-spacing: 1px;
+      color: var(--card);
       transition: opacity .25s;
     }
 
@@ -128,7 +131,7 @@
     }
 
     .breadcrumb a:hover {
-      color: var(--navy);
+      color: var(--card);
     }
 
     /* INTRO */
@@ -153,7 +156,7 @@
     .intro-icon {
       width: 42px;
       height: 42px;
-      color: var(--green);
+      color: #A9C49F;
     }
 
     .intro h1 {
@@ -163,13 +166,14 @@
       letter-spacing: -2.5px;
       font-weight: 500;
       margin-bottom: 25px;
+      color: var(--card);
     }
 
     .intro p {
       max-width: 600px;
       font-size: 16px;
       line-height: 1.85;
-      color: #536A7C;
+      color: #D0DBE5;
     }
 
     /* BUSINESSES */
@@ -190,19 +194,20 @@
       justify-content: space-between;
       transition: transform .3s ease,
                   box-shadow .3s ease;
+      color: var(--navy);
     }
 
     .business:hover {
       transform: translateY(-5px);
-      box-shadow: 0 15px 35px rgba(38,60,89,.08);
+      box-shadow: 0 15px 35px rgba(0,0,0,.18);
     }
 
     .andemik {
-      background: var(--soft-green);
+      background: var(--card);
     }
 
     .kiltiv {
-      background: var(--soft-green-2);
+      background: var(--card);
     }
 
     .business-top {
@@ -228,6 +233,7 @@
       font-weight: 500;
       letter-spacing: -1.5px;
       margin-bottom: 15px;
+      color: var(--navy);
     }
 
     .business-description {
@@ -275,13 +281,14 @@
       font-weight: 500;
       letter-spacing: -1px;
       margin-bottom: 20px;
+      color: var(--card);
     }
 
     .closing p {
       max-width: 550px;
       font-size: 14px;
       line-height: 1.8;
-      color: #536A7C;
+      color: #D0DBE5;
     }
 
     /* FOOTER */
@@ -301,12 +308,12 @@
     .get-in-touch {
       font-size: 11px;
       letter-spacing: 1px;
-      color: var(--blue);
+      color: #A9C4E8;
       transition: color .2s;
     }
 
     .get-in-touch:hover {
-      color: var(--navy);
+      color: var(--card);
     }
 
     .copyright {
@@ -314,7 +321,7 @@
       padding-top: 20px;
       font-size: 10px;
       letter-spacing: 1px;
-      color: #89918C;
+      color: #A5B3C2;
     }
 
     a:focus-visible {
