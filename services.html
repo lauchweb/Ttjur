@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Support & Services | TTJUR - Official Website</title>
+  <meta name="description" content="Discover TTJUR's Support & Services activities.">
+  <meta name="keywords" content="support, services">
+  <meta name="author" content="TTJUR">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#F8F8F4">
+  <link rel="canonical" href="https://ttjur.com/services.html">
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TTJUR">
+  <meta property="og:title" content="Support & Services | TTJUR">
+  <meta property="og:description" content="Discover TTJUR's Support & Services activities.">
+  <meta property="og:url" content="https://ttjur.com/services.html">
+
+  <!-- TWITTER -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Support & Services | TTJUR">
+  <meta name="twitter:description" content="Discover TTJUR's Support & Services activities.">
+
+  <!-- STRUCTURED DATA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Support & Services | TTJUR",
+    "url": "https://ttjur.com/services.html",
+    "description": "TTJUR's Support & Services activities.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "TTJUR",
+      "url": "https://ttjur.com/"
+    },
+    "about": {
+      "@type": "Organization",
+      "name": "TTJUR",
+      "url": "https://ttjur.com/"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --background: #F8F8F4;
+      --navy: #263C59;
+      --blue: #668BC4;
+      --muted: #64839C;
+      --accent: #64839C;
+      --soft-blue: #DCE7EF;
+      --soft-blue-2: #E5E9EF;
+      --line: #E0E3DF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--background);
+      color: var(--navy);
+      font-family: Arial, Helvetica, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1180px, 90%);
+      margin: auto;
+    }
+
+    /* HEADER */
+
+    header {
+      padding: 30px 0;
+    }
+
+    .navigation {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 29px;
+      font-weight: 700;
+      letter-spacing: -1.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+    }
+
+    .nav-links a {
+      font-size: 11px;
+      letter-spacing: 1px;
+      transition: opacity .25s;
+    }
+
+    .nav-links a:hover {
+      opacity: .55;
+    }
+
+    /* BREADCRUMB */
+
+    .breadcrumb {
+      padding-top: 35px;
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: .6px;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--navy);
+    }
+
+    /* INTRO */
+
+    .intro {
+      padding: 95px 0 90px;
+    }
+
+    .intro-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: var(--muted);
+    }
+
+    .intro-icon {
+      width: 42px;
+      height: 42px;
+      color: var(--accent);
+    }
+
+    .intro h1 {
+      max-width: 850px;
+      font-size: clamp(40px, 6vw, 68px);
+      line-height: 1.08;
+      letter-spacing: -2.5px;
+      font-weight: 500;
+      margin-bottom: 25px;
+    }
+
+    .intro p {
+      max-width: 600px;
+      font-size: 16px;
+      line-height: 1.85;
+      color: #536A7C;
+    }
+
+    /* BUSINESSES */
+
+    .businesses {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      padding-bottom: 100px;
+    }
+
+    .business {
+      min-height: 330px;
+      border-radius: 13px;
+      padding: 35px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform .3s ease,
+                  box-shadow .3s ease;
+    }
+
+    .business:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(38,60,89,.08);
+    }
+
+    .konpran {
+      background: var(--soft-blue);
+    }
+
+    .kontatak {
+      background: var(--soft-blue-2);
+    }
+
+    .business-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .business-category {
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      color: var(--accent);
+    }
+
+    .business-symbol {
+      width: 38px;
+      height: 38px;
+      color: var(--accent);
+    }
+
+    .business h2 {
+      font-size: clamp(31px, 4vw, 43px);
+      font-weight: 500;
+      letter-spacing: -1.5px;
+      margin-bottom: 15px;
+    }
+
+    .business-description {
+      max-width: 390px;
+      font-size: 14px;
+      line-height: 1.85;
+      color: #536A7C;
+    }
+
+    .business-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 35px;
+    }
+
+    .business-link {
+      font-size: 11px;
+      letter-spacing: 1.1px;
+      color: var(--navy);
+      border-bottom: 1px solid rgba(38,60,89,.3);
+      padding-bottom: 5px;
+      transition: color .2s, border-color .2s;
+    }
+
+    .business:hover .business-link {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .external-arrow {
+      font-size: 20px;
+      color: var(--accent);
+    }
+
+    /* CLOSING */
+
+    .closing {
+      padding: 35px 0 70px;
+      border-top: 1px solid var(--line);
+    }
+
+    .closing h2 {
+      font-size: clamp(25px, 3vw, 36px);
+      font-weight: 500;
+      letter-spacing: -1px;
+      margin-bottom: 20px;
+    }
+
+    .closing p {
+      max-width: 550px;
+      font-size: 14px;
+      line-height: 1.8;
+      color: #536A7C;
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 25px 0 18px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 25px;
+    }
+
+    .get-in-touch {
+      font-size: 11px;
+      letter-spacing: 1px;
+      color: var(--blue);
+      transition: color .2s;
+    }
+
+    .get-in-touch:hover {
+      color: var(--navy);
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 20px;
+      font-size: 10px;
+      letter-spacing: 1px;
+      color: #89918C;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 5px;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 650px) {
+      header {
+        padding: 23px 0;
+      }
+
+      .logo {
+        font-size: 25px;
+      }
+
+      .nav-links {
+        gap: 16px;
+      }
+
+      .nav-links a {
+        font-size: 10px;
+      }
+
+      .breadcrumb {
+        padding-top: 25px;
+      }
+
+      .intro {
+        padding: 65px 0 55px;
+      }
+
+      .intro h1 {
+        letter-spacing: -1.5px;
+      }
+
+      .businesses {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding-bottom: 65px;
+      }
+
+      .business {
+        min-height: 285px;
+        padding: 27px;
+      }
+
+      .closing {
+        padding: 30px 0 50px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="container">
+    <nav class="navigation" aria-label="Main navigation">
+
+      <a href="/" class="logo" aria-label="TTJUR home">
+        TTJUR.
+      </a>
+
+      <div class="nav-links">
+        <a href="/#about">ABOUT</a>
+        <a href="/#story">OUR STORY</a>
+      </div>
+
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+      <a href="/">TTJUR</a>
+      &nbsp; / &nbsp;
+      SUPPORT &amp; SERVICES
+    </div>
+
+    <!-- INTRO -->
+    <section class="intro">
+
+      <div class="intro-top">
+        <span class="eyebrow">
+          TTJUR / SUPPORT &amp; SERVICES
+        </span>
+
+        <svg class="intro-icon"
+             viewBox="0 0 40 40"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.5"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+          <circle cx="20" cy="20" r="14"/>
+          <path d="M20 6V34"/>
+          <path d="M6 20H34"/>
+          <path d="M11 11L29 29"/>
+          <path d="M29 11L11 29"/>
+        </svg>
+
+      </div>
+
+      <h1>
+        Bringing people and possibilities together.
+      </h1>
+
+      <p>
+        We believe in the value of good support,
+        meaningful connections and services that
+        make everyday things work better.
+      </p>
+
+    </section>
+
+    <!-- BUSINESSES -->
+    <section class="businesses" aria-label="Our support and services businesses">
+
+      <!-- KONPRAN -->
+      <a
+        href="https://konpran.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="business konpran"
+        aria-label="Visit Konpran website">
+
+        <div class="business-top">
+
+          <span class="business-category">
+            SUPPORT &amp; SERVICES
+          </span>
+
+          <svg class="business-symbol"
+               viewBox="0 0 40 40"
+               fill="none"
+               stroke="currentColor"
+               stroke-width="1.5"
+               stroke-linecap="round"
+               stroke-linejoin="round"
+               aria-hidden="true">
+            <circle cx="20" cy="20" r="13"/>
+            <path d="M13 20H27"/>
+            <path d="M20 13V27"/>
+            <path d="M15 15L25 25"/>
+            <path d="M25 15L15 25"/>
+          </svg>
+
+        </div>
+
+        <div>
+
+          <h2>KONPRAN.</h2>
+
+          <p class="business-description">
+            Discover the world of Konpran and its
+            place within TTJUR's activities.
+          </p>
+
+        </div>
+
+        <div class="business-bottom">
+
+          <span class="business-link">
+            VISIT KONPRAN ↗
+          </span>
+
+          <span class="external-arrow" aria-hidden="true">↗</span>
+
+        </div>
+
+      </a>
+
+      <!-- KONTATAK -->
+      <a
+        href="https://kontatak.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="business kontatak"
+        aria-label="Visit Kontatak website">
+
+        <div class="business-top">
+
+          <span class="business-category">
+            SUPPORT &amp; SERVICES
+          </span>
+
+          <svg class="business-symbol"
+               viewBox="0 0 40 40"
+               fill="none"
+               stroke="currentColor"
+               stroke-width="1.5"
+               stroke-linecap="round"
+               stroke-linejoin="round"
+               aria-hidden="true">
+            <circle cx="20" cy="20" r="13"/>
+            <circle cx="20" cy="20" r="5"/>
+            <path d="M20 2V7"/>
+            <path d="M20 33V38"/>
+            <path d="M2 20H7"/>
+            <path d="M33 20H38"/>
+          </svg>
+
+        </div>
+
+        <div>
+
+          <h2>KONTATAK.</h2>
+
+          <p class="business-description">
+            Discover the world of Kontatak and its
+            place within TTJUR's activities.
+          </p>
+
+        </div>
+
+        <div class="business-bottom">
+
+          <span class="business-link">
+            VISIT KONTATAK ↗
+          </span>
+
+          <span class="external-arrow" aria-hidden="true">↗</span>
+
+        </div>
+
+      </a>
+
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing">
+
+      <h2>
+        Good things start with connection.
+      </h2>
+
+      <p>
+        Different initiatives. A shared commitment
+        to making connections and providing support
+        where it matters.
+      </p>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="container">
+
+    <div class="footer-top">
+
+      <a href="/" class="logo" aria-label="TTJUR home">
+        TTJUR.
+      </a>
+
+      <a href="mailto:contact@ttjur.com"
+         class="get-in-touch">
+        GET IN TOUCH ↗
+      </a>
+
+    </div>
+
+    <div class="copyright">
+      © 2026 TTJUR. ALL RIGHTS RESERVED.
+    </div>
+
+  </footer>
+
+</body>
+</html>
