@@ -4,58 +4,59 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- SEO -->
-  <title>Ecology & Conservation | TTJUR - Official Website</title>
-  <meta name="description" content="Discover TTJUR's Ecology & Conservation activities.">
-  <meta name="keywords" content="TTJUR, ecology, conservation">
+  <!-- PRIMARY SEO -->
+  <title>Ecology & Conservation | TTJUR</title>
+  <meta name="description" content="Explore ecology and conservation through Nou Andemik, dedicated to native flora, plant conservation, nursery cultivation and protecting the natural environment.">
+  <meta name="keywords" content="ecology, conservation, native plants, native flora, plant nursery, biodiversity, environmental conservation, Nou Andemik, Mauritius">
   <meta name="author" content="TTJUR">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#F8F8F4">
+  <meta name="theme-color" content="#263C59">
   <link rel="canonical" href="https://ttjur.com/ecology.html">
 
   <!-- OPEN GRAPH -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TTJUR">
   <meta property="og:title" content="Ecology & Conservation | TTJUR">
-  <meta property="og:description" content="Discover TTJUR's Ecology & Conservation activities.">
+  <meta property="og:description" content="Explore ecology and conservation through Nou Andemik, dedicated to native flora, plant conservation and the natural environment.">
   <meta property="og:url" content="https://ttjur.com/ecology.html">
 
   <!-- TWITTER -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Ecology & Conservation | TTJUR">
-  <meta name="twitter:description" content="Discover TTJUR's Ecology & Conservation activities.">
+  <meta name="twitter:description" content="Explore ecology and conservation through Nou Andemik, native flora and environmental preservation.">
 
   <!-- STRUCTURED DATA -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Ecology & Conservation | TTJUR",
+    "name": "Ecology & Conservation",
     "url": "https://ttjur.com/ecology.html",
-    "description": "TTJUR's Ecology & Conservation activities.",
+    "description": "Explore ecology and conservation through Nou Andemik, dedicated to native flora, plant conservation and the natural environment.",
     "isPartOf": {
       "@type": "WebSite",
       "name": "TTJUR",
       "url": "https://ttjur.com/"
     },
     "about": {
-      "@type": "Organization",
-      "name": "TTJUR",
-      "url": "https://ttjur.com/"
+      "@type": "Thing",
+      "name": "Ecology and Conservation"
     }
   }
   </script>
 
   <style>
     :root {
-      --background: #F8F8F4;
+      --background: #263C59;
       --navy: #263C59;
       --blue: #668BC4;
-      --muted: #64839C;
+      --muted: #AABCD0;
       --green: #64866B;
+      --off-white: #F8F8F4;
       --soft-green: #E1E9DE;
       --soft-green-2: #E9EBDD;
-      --line: #E0E3DF;
+      --line: rgba(248,248,244,.22);
+      --white: #FFFFFF;
     }
 
     * {
@@ -70,7 +71,7 @@
 
     body {
       background: var(--background);
-      color: var(--navy);
+      color: var(--off-white);
       font-family: Arial, Helvetica, sans-serif;
       -webkit-font-smoothing: antialiased;
     }
@@ -101,6 +102,7 @@
       font-size: 29px;
       font-weight: 700;
       letter-spacing: -1.5px;
+      color: var(--off-white);
     }
 
     .nav-links {
@@ -111,11 +113,12 @@
     .nav-links a {
       font-size: 11px;
       letter-spacing: 1px;
+      color: var(--off-white);
       transition: opacity .25s;
     }
 
     .nav-links a:hover {
-      opacity: .55;
+      opacity: .6;
     }
 
     /* BREADCRUMB */
@@ -128,7 +131,7 @@
     }
 
     .breadcrumb a:hover {
-      color: var(--navy);
+      color: var(--white);
     }
 
     /* INTRO */
@@ -153,7 +156,7 @@
     .intro-icon {
       width: 42px;
       height: 42px;
-      color: var(--green);
+      color: #9DBB9D;
     }
 
     .intro h1 {
@@ -162,6 +165,7 @@
       line-height: 1.08;
       letter-spacing: -2.5px;
       font-weight: 500;
+      color: var(--off-white);
       margin-bottom: 25px;
     }
 
@@ -169,7 +173,7 @@
       max-width: 600px;
       font-size: 16px;
       line-height: 1.85;
-      color: #536A7C;
+      color: #D0DCE7;
     }
 
     /* BUSINESSES */
@@ -190,19 +194,13 @@
       justify-content: space-between;
       transition: transform .3s ease,
                   box-shadow .3s ease;
+      color: var(--navy);
+      background: var(--off-white);
     }
 
     .business:hover {
       transform: translateY(-5px);
-      box-shadow: 0 15px 35px rgba(38,60,89,.08);
-    }
-
-    .andemik {
-      background: var(--soft-green);
-    }
-
-    .kiltiv {
-      background: var(--soft-green-2);
+      box-shadow: 0 15px 35px rgba(0,0,0,.16);
     }
 
     .business-top {
@@ -275,13 +273,14 @@
       font-weight: 500;
       letter-spacing: -1px;
       margin-bottom: 20px;
+      color: var(--off-white);
     }
 
     .closing p {
       max-width: 550px;
       font-size: 14px;
       line-height: 1.8;
-      color: #536A7C;
+      color: #D0DCE7;
     }
 
     /* FOOTER */
@@ -301,12 +300,12 @@
     .get-in-touch {
       font-size: 11px;
       letter-spacing: 1px;
-      color: var(--blue);
+      color: #A9C4ED;
       transition: color .2s;
     }
 
     .get-in-touch:hover {
-      color: var(--navy);
+      color: var(--white);
     }
 
     .copyright {
@@ -314,11 +313,11 @@
       padding-top: 20px;
       font-size: 10px;
       letter-spacing: 1px;
-      color: #89918C;
+      color: #AABBCD;
     }
 
     a:focus-visible {
-      outline: 2px solid var(--blue);
+      outline: 2px solid #A9C4ED;
       outline-offset: 5px;
     }
 
@@ -413,7 +412,7 @@
 
       <div class="intro-top">
         <span class="eyebrow">
-          TTJUR / ECOLOGY &amp; CONSERVATION
+          ECOLOGY / CONSERVATION
         </span>
 
         <svg class="intro-icon"
@@ -445,7 +444,7 @@
     </section>
 
     <!-- BUSINESSES -->
-    <section class="businesses" aria-label="Our ecology and conservation business">
+    <section class="businesses" aria-label="Ecology and conservation">
 
       <!-- NOU ANDEMIK -->
       <a
@@ -509,7 +508,7 @@
       </h2>
 
       <p>
-        A shared commitment to preserving the
+        A commitment to preserving the
         world around us and the things that matter.
       </p>
 
@@ -534,7 +533,7 @@
     </div>
 
     <div class="copyright">
-      © 2026 TTJUR. ALL RIGHTS RESERVED.
+      © 2027 TTJUR. ALL RIGHTS RESERVED.
     </div>
 
   </footer>
