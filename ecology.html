@@ -237,11 +237,13 @@
       stroke-linejoin: round;
     }
 
-    .business h2 {
-      font-size: clamp(31px, 4vw, 43px);
-      font-weight: 500;
-      letter-spacing: -1.5px;
-      margin-bottom: 15px;
+    .business-content {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px 0;
     }
 
     .business-description {
@@ -253,7 +255,7 @@
 
     .business-bottom {
       display: flex;
-      justify-content: space-between;
+      justify-content: flex-end;
       align-items: center;
       padding-top: 35px;
     }
@@ -270,11 +272,6 @@
     .business:hover .business-link {
       color: #56866D;
       border-color: #56866D;
-    }
-
-    .external-arrow {
-      font-size: 20px;
-      color: #56866D;
     }
 
     /* CLOSING */
@@ -469,7 +466,7 @@
         <div class="business-top">
 
           <span class="business-category">
-            ECOLOGY &amp; CONSERVATION
+            NOU ANDEMIK.
           </span>
 
           <!-- EXACT ORIGINAL HOMEPAGE ECOLOGY ICON -->
@@ -485,9 +482,7 @@
 
         </div>
 
-        <div>
-
-          <h2>NOU ANDEMIK.</h2>
+        <div class="business-content">
 
           <p class="business-description">
             A nursery and fieldwork initiative dedicated
@@ -499,10 +494,8 @@
         <div class="business-bottom">
 
           <span class="business-link">
-            VISIT NOU ANDEMIK ↗
+            VISIT NOU ANDEMIK
           </span>
-
-          <span class="external-arrow" aria-hidden="true">↗</span>
 
         </div>
 
