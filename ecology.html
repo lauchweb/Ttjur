@@ -6,8 +6,8 @@
 
   <!-- PRIMARY SEO -->
   <title>Ecology & Conservation | TTJUR</title>
-  <meta name="description" content="Explore ecology and conservation through Nou Andemik and Andemik Lab, dedicated to native flora, plant conservation, research and the natural environment.">
-  <meta name="keywords" content="ecology, conservation, native plants, native flora, plant nursery, biodiversity, environmental conservation, Nou Andemik, Andemik Lab, Mauritius">
+  <meta name="description" content="Explore ecology and conservation through Nou Andemik, Andemik Lab and Nou Leritaz, dedicated to native flora, research, community and the natural environment.">
+  <meta name="keywords" content="ecology, conservation, native plants, native flora, plant nursery, biodiversity, environmental conservation, Nou Andemik, Andemik Lab, Nou Leritaz">
   <meta name="author" content="TTJUR">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#14243B">
@@ -18,13 +18,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TTJUR">
   <meta property="og:title" content="Ecology & Conservation | TTJUR">
-  <meta property="og:description" content="Explore ecology and conservation through Nou Andemik and Andemik Lab, dedicated to native flora, plant conservation and the natural environment.">
+  <meta property="og:description" content="Explore ecology and conservation through Nou Andemik, Andemik Lab and Nou Leritaz.">
   <meta property="og:url" content="https://ttjur.com/ecology.html">
 
   <!-- TWITTER -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Ecology & Conservation | TTJUR">
-  <meta name="twitter:description" content="Explore ecology and conservation through Nou Andemik and Andemik Lab.">
+  <meta name="twitter:description" content="Explore ecology and conservation through Nou Andemik, Andemik Lab and Nou Leritaz.">
 
   <!-- STRUCTURED DATA -->
   <script type="application/ld+json">
@@ -33,7 +33,7 @@
     "@type": "WebPage",
     "name": "Ecology & Conservation",
     "url": "https://ttjur.com/ecology.html",
-    "description": "Explore ecology and conservation through Nou Andemik and Andemik Lab, dedicated to native flora, plant conservation and the natural environment.",
+    "description": "Explore ecology and conservation through Nou Andemik, Andemik Lab and Nou Leritaz.",
     "isPartOf": {
       "@type": "WebSite",
       "name": "TTJUR",
@@ -149,7 +149,7 @@
       margin-bottom: 28px;
     }
 
-    /* ORIGINAL HOMEPAGE ECOLOGY ICON */
+    /* ORIGINAL BACKGROUND ECOLOGY ICON */
 
     .intro-icon {
       width: 42px;
@@ -185,15 +185,16 @@
 
     .businesses {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 20px;
       padding-bottom: 100px;
     }
 
     .business {
+      min-width: 0;
       min-height: 330px;
       border-radius: 13px;
-      padding: 35px;
+      padding: 30px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -212,20 +213,22 @@
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
+      gap: 10px;
     }
 
     .business-category {
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 600;
-      letter-spacing: 1.7px;
+      letter-spacing: 1.5px;
       color: #263C59;
     }
 
-    /* ORIGINAL GRID ICON */
+    /* ORIGINAL GRID ICONS */
 
     .business-symbol {
       width: 42px;
       height: 42px;
+      flex-shrink: 0;
       color: #56866D;
       stroke: currentColor;
       fill: none;
@@ -255,6 +258,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
       padding-top: 35px;
     }
 
@@ -265,12 +269,13 @@
     }
 
     .business-link {
-      font-size: 11px;
-      letter-spacing: 1.1px;
+      font-size: 10px;
+      letter-spacing: 1px;
       color: #263C59;
       border-bottom: 1px solid rgba(38,60,89,.3);
       padding-bottom: 5px;
       transition: color .2s, border-color .2s;
+      white-space: nowrap;
     }
 
     .business:hover .business-link {
@@ -283,7 +288,22 @@
     .lab-symbol {
       width: 42px;
       height: 42px;
+      flex-shrink: 0;
       color: #668BC4;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* NOU LERITAZ NGO ICON */
+
+    .ngo-symbol {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+      color: #64866B;
       stroke: currentColor;
       fill: none;
       stroke-width: 1.5;
@@ -349,6 +369,14 @@
       outline-offset: 5px;
     }
 
+    /* TABLET */
+
+    @media (max-width: 900px) {
+      .businesses {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
     /* MOBILE */
 
     @media (max-width: 650px) {
@@ -389,6 +417,14 @@
       .business {
         min-height: 285px;
         padding: 27px;
+      }
+
+      .business-category {
+        font-size: 13px;
+      }
+
+      .business-link {
+        font-size: 11px;
       }
 
       .closing {
@@ -533,7 +569,7 @@
             ANDEMIK LAB
           </span>
 
-          <!-- ANDEMIK LAB GRID ICON -->
+          <!-- EXISTING ANDEMIK LAB GRID ICON -->
           <svg class="lab-symbol"
                viewBox="0 0 40 40"
                fill="none"
@@ -567,6 +603,60 @@
 
           <span class="business-link">
             VISIT ANDEMIK LAB
+          </span>
+
+        </div>
+
+      </a>
+
+      <!-- NOU LERITAZ -->
+      <a
+        href="https://nouleritaz.org/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="business nou-leritaz"
+        aria-label="Visit Nou Leritaz website">
+
+        <div class="business-top">
+
+          <span class="business-category">
+            NOU LERITAZ
+          </span>
+
+          <!-- NGO ICON -->
+          <svg class="ngo-symbol"
+               viewBox="0 0 40 40"
+               fill="none"
+               stroke="currentColor"
+               stroke-width="1.5"
+               stroke-linecap="round"
+               stroke-linejoin="round"
+               aria-hidden="true">
+            <path d="M20 33C16 29 7 23 7 15C7 10 11 7 16 9C18 10 20 13 20 13C20 13 22 10 24 9C29 7 33 10 33 15C33 23 24 29 20 33Z"/>
+            <path d="M5 25C8 24 11 26 14 29"/>
+            <path d="M35 25C32 24 29 26 26 29"/>
+            <path d="M14 31L18 35H22L26 31"/>
+          </svg>
+
+        </div>
+
+        <div class="business-content">
+
+          <p class="business-description">
+            A commitment to community, heritage
+            and the values we share.
+          </p>
+
+        </div>
+
+        <div class="business-bottom">
+
+          <span class="business-label">
+            OPEN GROUND
+          </span>
+
+          <span class="business-link">
+            VISIT NOU LERITAZ
           </span>
 
         </div>
