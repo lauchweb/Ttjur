@@ -10,7 +10,8 @@
   <meta name="keywords" content="ecology, conservation, native plants, native flora, plant nursery, biodiversity, environmental conservation, Nou Andemik, Mauritius">
   <meta name="author" content="TTJUR">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#263C59">
+  <meta name="theme-color" content="#14243B">
+  <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://ttjur.com/ecology.html">
 
   <!-- OPEN GRAPH -->
@@ -47,16 +48,17 @@
 
   <style>
     :root {
-      --background: #263C59;
+      --background: #14243B;
       --navy: #263C59;
+      --navy-dark: #142338;
       --blue: #668BC4;
-      --muted: #AABCD0;
-      --green: #64866B;
-      --off-white: #F8F8F4;
+      --muted: #C1CEDB;
+      --green: #56866D;
+      --off-white: #F3F1E9;
       --soft-green: #E1E9DE;
       --soft-green-2: #E9EBDD;
-      --line: rgba(248,248,244,.22);
-      --white: #FFFFFF;
+      --line: rgba(255,255,255,.12);
+      --white: #F8F8F4;
     }
 
     * {
@@ -71,7 +73,7 @@
 
     body {
       background: var(--background);
-      color: var(--off-white);
+      color: var(--white);
       font-family: Arial, Helvetica, sans-serif;
       -webkit-font-smoothing: antialiased;
     }
@@ -102,7 +104,7 @@
       font-size: 29px;
       font-weight: 700;
       letter-spacing: -1.5px;
-      color: var(--off-white);
+      color: var(--white);
     }
 
     .nav-links {
@@ -113,7 +115,7 @@
     .nav-links a {
       font-size: 11px;
       letter-spacing: 1px;
-      color: var(--off-white);
+      color: var(--white);
       transition: opacity .25s;
     }
 
@@ -156,7 +158,7 @@
     .intro-icon {
       width: 42px;
       height: 42px;
-      color: #9DBB9D;
+      color: #56866D;
     }
 
     .intro h1 {
@@ -165,7 +167,7 @@
       line-height: 1.08;
       letter-spacing: -2.5px;
       font-weight: 500;
-      color: var(--off-white);
+      color: var(--white);
       margin-bottom: 25px;
     }
 
@@ -173,7 +175,7 @@
       max-width: 600px;
       font-size: 16px;
       line-height: 1.85;
-      color: #D0DCE7;
+      color: #D0DAE4;
     }
 
     /* BUSINESSES */
@@ -194,8 +196,8 @@
       justify-content: space-between;
       transition: transform .3s ease,
                   box-shadow .3s ease;
-      color: var(--navy);
-      background: var(--off-white);
+      color: #263C59;
+      background: #F3F1E9;
     }
 
     .business:hover {
@@ -212,13 +214,13 @@
     .business-category {
       font-size: 10px;
       letter-spacing: 1.5px;
-      color: var(--green);
+      color: #56866D;
     }
 
     .business-symbol {
-      width: 38px;
-      height: 38px;
-      color: var(--green);
+      width: 42px;
+      height: 42px;
+      color: #56866D;
     }
 
     .business h2 {
@@ -245,27 +247,26 @@
     .business-link {
       font-size: 11px;
       letter-spacing: 1.1px;
-      color: var(--navy);
+      color: #263C59;
       border-bottom: 1px solid rgba(38,60,89,.3);
       padding-bottom: 5px;
       transition: color .2s, border-color .2s;
     }
 
     .business:hover .business-link {
-      color: var(--green);
-      border-color: var(--green);
+      color: #56866D;
+      border-color: #56866D;
     }
 
     .external-arrow {
       font-size: 20px;
-      color: var(--green);
+      color: #56866D;
     }
 
     /* CLOSING */
 
     .closing {
       padding: 35px 0 70px;
-      border-top: 1px solid var(--line);
     }
 
     .closing h2 {
@@ -273,14 +274,14 @@
       font-weight: 500;
       letter-spacing: -1px;
       margin-bottom: 20px;
-      color: var(--off-white);
+      color: var(--white);
     }
 
     .closing p {
       max-width: 550px;
       font-size: 14px;
       line-height: 1.8;
-      color: #D0DCE7;
+      color: #D0DAE4;
     }
 
     /* FOOTER */
@@ -293,19 +294,18 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1px solid var(--line);
       padding-bottom: 25px;
     }
 
     .get-in-touch {
       font-size: 11px;
       letter-spacing: 1px;
-      color: #A9C4ED;
+      color: #AFC3DE;
       transition: color .2s;
     }
 
     .get-in-touch:hover {
-      color: var(--white);
+      color: #FFFFFF;
     }
 
     .copyright {
@@ -313,11 +313,11 @@
       padding-top: 20px;
       font-size: 10px;
       letter-spacing: 1px;
-      color: #AABBCD;
+      color: #B0BFCE;
     }
 
     a:focus-visible {
-      outline: 2px solid #A9C4ED;
+      outline: 2px solid var(--blue);
       outline-offset: 5px;
     }
 
@@ -415,17 +415,15 @@
           ECOLOGY / CONSERVATION
         </span>
 
-        <svg class="intro-icon"
+        <!-- EXACT HOMEPAGE ECOLOGY ICON -->
+        <svg class="intro-icon sector-icon"
              viewBox="0 0 40 40"
-             fill="none"
-             stroke="currentColor"
-             stroke-width="1.5"
-             stroke-linecap="round"
-             stroke-linejoin="round"
              aria-hidden="true">
-          <path d="M20 35V17"/>
-          <path d="M20 24C11 24 7 18 8 10C16 9 22 13 20 24Z"/>
-          <path d="M20 19C20 10 26 6 34 7C35 15 29 21 20 19Z"/>
+          <path d="M20 35V20"/>
+          <path d="M20 25C9 25 5 17 7 7C17 6 24 12 20 25Z"/>
+          <path d="M20 20C20 9 27 4 36 5C37 15 30 23 20 20Z"/>
+          <path d="M12 16L20 25"/>
+          <path d="M29 12L20 20"/>
         </svg>
 
       </div>
@@ -460,17 +458,15 @@
             ECOLOGY &amp; CONSERVATION
           </span>
 
-          <svg class="business-symbol"
+          <!-- EXACT HOMEPAGE ECOLOGY ICON -->
+          <svg class="business-symbol sector-icon"
                viewBox="0 0 40 40"
-               fill="none"
-               stroke="currentColor"
-               stroke-width="1.5"
-               stroke-linecap="round"
-               stroke-linejoin="round"
                aria-hidden="true">
-            <path d="M20 35V17"/>
-            <path d="M20 24C11 24 7 18 8 10C16 9 22 13 20 24Z"/>
-            <path d="M20 19C20 10 26 6 34 7C35 15 29 21 20 19Z"/>
+            <path d="M20 35V20"/>
+            <path d="M20 25C9 25 5 17 7 7C17 6 24 12 20 25Z"/>
+            <path d="M20 20C20 9 27 4 36 5C37 15 30 23 20 20Z"/>
+            <path d="M12 16L20 25"/>
+            <path d="M29 12L20 20"/>
           </svg>
 
         </div>
@@ -533,7 +529,7 @@
     </div>
 
     <div class="copyright">
-      © 2027 TTJUR. ALL RIGHTS RESERVED.
+      © 2026–2027 TTJUR. ALL RIGHTS RESERVED.
     </div>
 
   </footer>
