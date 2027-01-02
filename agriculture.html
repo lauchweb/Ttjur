@@ -5,34 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- SEO -->
-  <title>Agriculture & Farming | TTJUR - Official Website</title>
-  <meta name="description" content="Discover TTJUR's Agriculture & Farming activities.">
-  <meta name="keywords" content="TTJUR, agriculture, farming">
+  <title>Agriculture & Farming | TTJUR</title>
+  <meta name="description" content="Discover TTJUR's Agriculture and Farming activities through Kiltiv, bringing together cultivation, nature and responsible growth.">
+  <meta name="keywords" content="TTJUR, agriculture, farming, Kiltiv, cultivation, nature">
   <meta name="author" content="TTJUR">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#14243B">
+  <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://ttjur.com/agriculture.html">
 
   <!-- OPEN GRAPH -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TTJUR">
   <meta property="og:title" content="Agriculture & Farming | TTJUR">
-  <meta property="og:description" content="Discover TTJUR's Agriculture & Farming activities.">
+  <meta property="og:description" content="Discover TTJUR's Agriculture and Farming activities through Kiltiv.">
   <meta property="og:url" content="https://ttjur.com/agriculture.html">
 
   <!-- TWITTER -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Agriculture & Farming | TTJUR">
-  <meta name="twitter:description" content="Discover TTJUR's Agriculture & Farming activities.">
+  <meta name="twitter:description" content="Discover TTJUR's Agriculture and Farming activities through Kiltiv.">
 
   <!-- STRUCTURED DATA -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Agriculture & Farming | TTJUR",
+    "name": "Agriculture & Farming",
     "url": "https://ttjur.com/agriculture.html",
-    "description": "TTJUR's Agriculture & Farming activities.",
+    "description": "Discover TTJUR's Agriculture and Farming activities through Kiltiv.",
     "isPartOf": {
       "@type": "WebSite",
       "name": "TTJUR",
@@ -50,14 +51,17 @@
     :root {
       --background: #14243B;
       --navy: #263C59;
+      --navy-dark: #142338;
       --blue: #668BC4;
       --muted: #C1CEDB;
-      --green: #64866B;
-      --card: #F3F1E9;
+      --green: #56866D;
+      --off-white: #F3F1E9;
       --soft-green: #E1E9DE;
       --soft-green-2: #E9EBDD;
       --line: rgba(255,255,255,.12);
       --white: #F8F8F4;
+      --card-text: #263C59;
+      --card-muted: #536A7C;
     }
 
     * {
@@ -148,7 +152,7 @@
       margin-bottom: 28px;
     }
 
-    /* AGRICULTURE BACKGROUND ICON - SAME AS HOMEPAGE */
+    /* AGRICULTURE ICON - TTJUR HOMEPAGE */
 
     .intro-icon {
       width: 42px;
@@ -167,18 +171,20 @@
       line-height: 1.12;
       letter-spacing: -2px;
       font-weight: 500;
-      margin-bottom: 20px;
       color: var(--white);
+      margin-bottom: 20px;
     }
 
     .intro p {
       max-width: 620px;
       font-size: 16px;
+      font-weight: 400;
       line-height: 1.85;
-      color: #C1CEDB;
+      letter-spacing: .1px;
+      color: var(--muted);
     }
 
-    /* BUSINESSES */
+    /* BUSINESS GRID */
 
     .businesses {
       display: grid;
@@ -188,38 +194,39 @@
     }
 
     .business {
+      min-width: 0;
       min-height: 330px;
       border-radius: 13px;
-      padding: 35px;
+      padding: 30px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      background: var(--off-white);
+      color: var(--card-text);
       transition: transform .3s ease,
                   box-shadow .3s ease;
-      color: var(--navy);
-      background: var(--card);
-      position: relative;
     }
 
     .business:hover {
       transform: translateY(-5px);
-      box-shadow: 0 15px 35px rgba(0,0,0,.18);
+      box-shadow: 0 15px 35px rgba(0,0,0,.16);
     }
 
     .business-top {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
+      gap: 10px;
     }
 
     .business-category {
       font-size: 12px;
       font-weight: 600;
       letter-spacing: 1.5px;
-      color: var(--navy);
+      color: var(--card-text);
     }
 
-    /* KILTIV GRID ICON - DIFFERENT FROM BACKGROUND ICON */
+    /* KILTIV GRID ICON */
 
     .business-symbol {
       width: 42px;
@@ -233,6 +240,8 @@
       stroke-linejoin: round;
     }
 
+    /* CENTERED DESCRIPTION */
+
     .business-content {
       flex: 1;
       display: flex;
@@ -242,43 +251,34 @@
       padding: 20px 0;
     }
 
-    .business-content-inner {
-      max-width: 390px;
-    }
-
-    .business h2 {
-      font-size: clamp(31px, 4vw, 43px);
-      font-weight: 500;
-      letter-spacing: -1.5px;
-      margin-bottom: 15px;
-      color: var(--navy);
-    }
-
     .business-description {
       max-width: 390px;
-      font-size: 14px;
-      line-height: 1.85;
-      color: #536A7C;
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.8;
+      color: var(--card-text);
     }
+
+    /* GRID BOTTOM */
 
     .business-bottom {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       padding-top: 35px;
     }
 
     .business-label {
       font-size: 10px;
       letter-spacing: 1.5px;
-      color: #536A7C;
+      color: var(--card-muted);
     }
 
     .business-link {
       font-size: 10px;
       letter-spacing: 1px;
-      color: var(--navy);
+      color: var(--card-text);
       border-bottom: 1px solid rgba(38,60,89,.3);
       padding-bottom: 5px;
       transition: color .2s, border-color .2s;
@@ -286,8 +286,8 @@
     }
 
     .business:hover .business-link {
-      color: #64866B;
-      border-color: #64866B;
+      color: #56866D;
+      border-color: #56866D;
     }
 
     /* CLOSING */
@@ -429,13 +429,13 @@
   <header class="container">
     <nav class="navigation" aria-label="Main navigation">
 
-      <a href="/" class="logo" aria-label="TTJUR home">
+      <a href="https://ttjur.com/" class="logo" aria-label="TTJUR home">
         TTJUR.
       </a>
 
       <div class="nav-links">
-        <a href="/about.html">ABOUT</a>
-        <a href="/our-story">OUR STORY</a>
+        <a href="https://ttjur.com/about.html">ABOUT</a>
+        <a href="https://ttjur.com/our-story">OUR STORY</a>
       </div>
 
     </nav>
@@ -455,7 +455,7 @@
 
       <div class="intro-top">
 
-        <!-- HOMEPAGE AGRICULTURE ICON -->
+        <!-- SAME AGRICULTURE ICON AS TTJUR HOMEPAGE -->
         <svg class="intro-icon"
              viewBox="0 0 40 40"
              aria-hidden="true">
@@ -483,8 +483,8 @@
 
     </section>
 
-    <!-- BUSINESSES -->
-    <section class="businesses" aria-label="Our agriculture business">
+    <!-- BUSINESS GRID -->
+    <section class="businesses" aria-label="Agriculture and farming">
 
       <!-- KILTIV -->
       <a
@@ -500,30 +500,27 @@
             KILTIV
           </span>
 
-          <!-- KILTIV'S OWN GRID ICON -->
+          <!-- KILTIV'S DISTINCTIVE GRID ICON -->
           <svg class="business-symbol"
                viewBox="0 0 40 40"
                aria-hidden="true">
-            <path d="M20 34V19"/>
-            <path d="M20 23C11 23 7 17 8 9C16 8 22 13 20 23Z"/>
-            <path d="M20 18C20 10 26 6 34 7C35 15 29 21 20 18Z"/>
-            <path d="M9 34H31"/>
-            <path d="M14 29L20 25L26 29"/>
+            <path d="M20 34V20"/>
+            <path d="M20 23C13 23 10 18 11 12C17 11 22 15 20 23Z"/>
+            <path d="M20 18C20 11 25 7 31 8C32 14 27 20 20 18Z"/>
+            <path d="M6 34H34"/>
+            <path d="M9 29H31"/>
+            <path d="M12 29V34"/>
+            <path d="M20 29V34"/>
+            <path d="M28 29V34"/>
           </svg>
 
         </div>
 
         <div class="business-content">
 
-          <div class="business-content-inner">
-
-            <h2>KILTIV</h2>
-
-            <p class="business-description">
-              Naturally grown products and agricultural cultivation, with a purpose rooted in the land and a closer connection to nature.
-            </p>
-
-          </div>
+          <p class="business-description">
+            Naturally grown products and agricultural cultivation, with a purpose rooted in the land and a closer connection to nature.
+          </p>
 
         </div>
 
@@ -564,7 +561,7 @@
 
     <div class="footer-top">
 
-      <a href="/" class="logo" aria-label="TTJUR home">
+      <a href="https://ttjur.com/" class="logo" aria-label="TTJUR home">
         TTJUR.
       </a>
 
