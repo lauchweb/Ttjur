@@ -5,12 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- SEO -->
-  <title>Support & Services | TTJUR - Official Website</title>
+  <title>Support & Services | TTJUR</title>
   <meta name="description" content="TTJUR brings together independent initiatives offering professional support, expertise and practical services.">
   <meta name="keywords" content="TTJUR, support, services, Konpran, Kont-Atak">
   <meta name="author" content="TTJUR">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#F8F8F4">
+  <meta name="theme-color" content="#14243B">
+  <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://ttjur.com/services.html">
 
   <!-- OPEN GRAPH -->
@@ -48,14 +49,17 @@
 
   <style>
     :root {
-      --background: #F8F8F4;
+      --background: #14243B;
       --navy: #263C59;
+      --navy-dark: #142338;
       --blue: #668BC4;
-      --muted: #64839C;
-      --accent: #64866B;
-      --soft-blue: #E1E9DE;
-      --soft-blue-2: #E9EBDD;
-      --line: #E0E3DF;
+      --muted: #C1CEDB;
+      --green: #56866D;
+      --off-white: #F3F1E9;
+      --soft-green: #E1E9DE;
+      --soft-green-2: #E9EBDD;
+      --line: rgba(255,255,255,.12);
+      --white: #F8F8F4;
     }
 
     * {
@@ -70,7 +74,7 @@
 
     body {
       background: var(--background);
-      color: var(--navy);
+      color: var(--white);
       font-family: Arial, Helvetica, sans-serif;
       -webkit-font-smoothing: antialiased;
     }
@@ -101,6 +105,7 @@
       font-size: 29px;
       font-weight: 700;
       letter-spacing: -1.5px;
+      color: var(--white);
     }
 
     .nav-links {
@@ -111,11 +116,12 @@
     .nav-links a {
       font-size: 11px;
       letter-spacing: 1px;
+      color: var(--white);
       transition: opacity .25s;
     }
 
     .nav-links a:hover {
-      opacity: .55;
+      opacity: .6;
     }
 
     /* BREADCRUMB */
@@ -128,7 +134,7 @@
     }
 
     .breadcrumb a:hover {
-      color: var(--navy);
+      color: var(--white);
     }
 
     /* INTRO */
@@ -139,135 +145,154 @@
 
     .intro-top {
       display: flex;
-      justify-content: space-between;
+      justify-content: flex-end;
       align-items: center;
       margin-bottom: 28px;
     }
 
-    .eyebrow {
-      font-size: 11px;
-      letter-spacing: 2px;
-      color: var(--muted);
-    }
+    /* ORIGINAL HOMEPAGE SUPPORT & SERVICES ICON */
 
     .intro-icon {
       width: 42px;
       height: 42px;
-      color: var(--accent);
+      color: #668BC4;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
 
     .intro h1 {
       max-width: 850px;
-      font-size: clamp(40px, 6vw, 68px);
-      line-height: 1.08;
-      letter-spacing: -2.5px;
+      font-size: clamp(36px, 5.2vw, 60px);
+      line-height: 1.12;
+      letter-spacing: -2px;
       font-weight: 500;
-      margin-bottom: 25px;
+      color: #F8F8F4;
+      margin-bottom: 20px;
     }
 
     .intro p {
-      max-width: 600px;
+      max-width: 620px;
       font-size: 16px;
+      font-weight: 400;
       line-height: 1.85;
-      color: #536A7C;
+      letter-spacing: .1px;
+      color: #C1CEDB;
     }
 
     /* BUSINESSES */
 
     .businesses {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 20px;
       padding-bottom: 100px;
     }
 
     .business {
+      min-width: 0;
       min-height: 330px;
       border-radius: 13px;
-      padding: 35px;
+      padding: 30px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       transition: transform .3s ease,
                   box-shadow .3s ease;
+      color: #263C59;
     }
 
     .business:hover {
       transform: translateY(-5px);
-      box-shadow: 0 15px 35px rgba(38,60,89,.08);
+      box-shadow: 0 15px 35px rgba(0,0,0,.16);
     }
 
     .konpran {
-      background: var(--soft-blue);
+      background: #E1E9DE;
     }
 
     .kontatak {
-      background: var(--soft-blue-2);
+      background: #E9EBDD;
     }
 
     .business-top {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
+      gap: 10px;
     }
 
     .business-category {
-      font-size: 10px;
+      font-size: 12px;
+      font-weight: 600;
       letter-spacing: 1.5px;
-      color: var(--accent);
+      color: #263C59;
     }
+
+    /* INDIVIDUAL GRID ICONS */
 
     .business-symbol {
-      width: 38px;
-      height: 38px;
-      color: var(--accent);
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+      color: #56866D;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
 
-    .business h2 {
-      font-size: clamp(31px, 4vw, 43px);
-      font-weight: 500;
-      letter-spacing: -1.5px;
-      margin-bottom: 15px;
+    .kontatak .business-symbol {
+      color: #668BC4;
+    }
+
+    .business-content {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px 0;
     }
 
     .business-description {
       max-width: 390px;
-      font-size: 14px;
-      line-height: 1.85;
-      color: #536A7C;
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.8;
+      color: #263C59;
     }
 
     .business-bottom {
       display: flex;
-      justify-content: space-between;
+      justify-content: flex-end;
       align-items: center;
+      gap: 8px;
       padding-top: 35px;
     }
 
     .business-link {
-      font-size: 11px;
-      letter-spacing: 1.1px;
-      color: var(--navy);
+      font-size: 10px;
+      letter-spacing: 1px;
+      color: #263C59;
       border-bottom: 1px solid rgba(38,60,89,.3);
       padding-bottom: 5px;
       transition: color .2s, border-color .2s;
+      white-space: nowrap;
     }
 
     .business:hover .business-link {
-      color: var(--accent);
-      border-color: var(--accent);
-    }
-
-    .external-arrow {
-      font-size: 20px;
-      color: var(--accent);
+      color: #56866D;
+      border-color: #56866D;
     }
 
     /* CLOSING */
 
     .closing {
       padding: 35px 0 70px;
-      border-top: 1px solid var(--line);
     }
 
     .closing h2 {
@@ -275,13 +300,14 @@
       font-weight: 500;
       letter-spacing: -1px;
       margin-bottom: 20px;
+      color: var(--white);
     }
 
     .closing p {
       max-width: 550px;
       font-size: 14px;
       line-height: 1.8;
-      color: #536A7C;
+      color: #D0DAE4;
     }
 
     /* FOOTER */
@@ -294,32 +320,39 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1px solid var(--line);
       padding-bottom: 25px;
     }
 
     .get-in-touch {
       font-size: 11px;
       letter-spacing: 1px;
-      color: var(--blue);
+      color: #AFC3DE;
       transition: color .2s;
     }
 
     .get-in-touch:hover {
-      color: var(--navy);
+      color: #FFFFFF;
     }
 
     .copyright {
       text-align: center;
       padding-top: 20px;
+      color: #B0BFCE;
       font-size: 10px;
       letter-spacing: 1px;
-      color: #89918C;
     }
 
     a:focus-visible {
-      outline: 2px solid var(--blue);
+      outline: 2px solid #668BC4;
       outline-offset: 5px;
+    }
+
+    /* TABLET */
+
+    @media (max-width: 900px) {
+      .businesses {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
     }
 
     /* MOBILE */
@@ -364,6 +397,14 @@
         padding: 27px;
       }
 
+      .business-category {
+        font-size: 13px;
+      }
+
+      .business-link {
+        font-size: 11px;
+      }
+
       .closing {
         padding: 30px 0 50px;
       }
@@ -387,13 +428,13 @@
   <header class="container">
     <nav class="navigation" aria-label="Main navigation">
 
-      <a href="/" class="logo" aria-label="TTJUR home">
+      <a href="https://ttjur.com/" class="logo" aria-label="TTJUR home">
         TTJUR.
       </a>
 
       <div class="nav-links">
-        <a href="/#about">ABOUT</a>
-        <a href="/#story">OUR STORY</a>
+        <a href="https://ttjur.com/about.html">ABOUT</a>
+        <a href="https://ttjur.com/our-story">OUR STORY</a>
       </div>
 
     </nav>
@@ -403,7 +444,7 @@
 
     <!-- BREADCRUMB -->
     <div class="breadcrumb">
-      <a href="/">TTJUR</a>
+      <a href="https://ttjur.com/">HOME</a>
       &nbsp; / &nbsp;
       SUPPORT &amp; SERVICES
     </div>
@@ -412,23 +453,13 @@
     <section class="intro">
 
       <div class="intro-top">
-        <span class="eyebrow">
-          TTJUR / SUPPORT &amp; SERVICES
-        </span>
 
+        <!-- HOMEPAGE SUPPORT & SERVICES ICON -->
         <svg class="intro-icon"
              viewBox="0 0 40 40"
-             fill="none"
-             stroke="currentColor"
-             stroke-width="1.5"
-             stroke-linecap="round"
-             stroke-linejoin="round"
              aria-hidden="true">
-          <circle cx="20" cy="20" r="14"/>
-          <path d="M20 6V34"/>
-          <path d="M6 20H34"/>
-          <path d="M11 11L29 29"/>
-          <path d="M29 11L11 29"/>
+          <path d="M24 8A9 9 0 0 0 12 19L5 26L14 35L21 28A9 9 0 0 0 32 16L25 23L17 15L24 8Z"/>
+          <path d="M9 30L12 33"/>
         </svg>
 
       </div>
@@ -446,7 +477,7 @@
     </section>
 
     <!-- BUSINESSES -->
-    <section class="businesses" aria-label="Our support and services businesses">
+    <section class="businesses" aria-label="Support and services">
 
       <!-- KONPRAN -->
       <a
@@ -459,9 +490,10 @@
         <div class="business-top">
 
           <span class="business-category">
-            SUPPORT &amp; SERVICES
+            KONPRAN
           </span>
 
+          <!-- KONPRAN GRID ICON -->
           <svg class="business-symbol"
                viewBox="0 0 40 40"
                fill="none"
@@ -479,9 +511,7 @@
 
         </div>
 
-        <div>
-
-          <h2>KONPRAN.</h2>
+        <div class="business-content">
 
           <p class="business-description">
             An independent practice built around careful thinking,
@@ -493,10 +523,8 @@
         <div class="business-bottom">
 
           <span class="business-link">
-            VISIT KONPRAN ↗
+            VISIT KONPRAN
           </span>
-
-          <span class="external-arrow" aria-hidden="true">↗</span>
 
         </div>
 
@@ -513,9 +541,10 @@
         <div class="business-top">
 
           <span class="business-category">
-            SUPPORT &amp; SERVICES
+            KONT-ATAK
           </span>
 
+          <!-- KONT-ATAK GRID ICON -->
           <svg class="business-symbol"
                viewBox="0 0 40 40"
                fill="none"
@@ -534,9 +563,7 @@
 
         </div>
 
-        <div>
-
-          <h2>KONT-ATAK.</h2>
+        <div class="business-content">
 
           <p class="business-description">
             Cybersecurity services covering vulnerability assessments,
@@ -548,10 +575,8 @@
         <div class="business-bottom">
 
           <span class="business-link">
-            VISIT KONT-ATAK ↗
+            VISIT KONT-ATAK
           </span>
-
-          <span class="external-arrow" aria-hidden="true">↗</span>
 
         </div>
 
@@ -581,19 +606,19 @@
 
     <div class="footer-top">
 
-      <a href="/" class="logo" aria-label="TTJUR home">
+      <a href="https://ttjur.com/" class="logo" aria-label="TTJUR home">
         TTJUR.
       </a>
 
       <a href="mailto:contact@ttjur.com"
          class="get-in-touch">
-        GET IN TOUCH ↗
+        GET IN TOUCH
       </a>
 
     </div>
 
     <div class="copyright">
-      © 2026 TTJUR. ALL RIGHTS RESERVED.
+      © 2026–2027 TTJUR. ALL RIGHTS RESERVED.
     </div>
 
   </footer>
